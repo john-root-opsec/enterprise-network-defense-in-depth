@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="620" viewBox="0 0 1600 620" role="img" aria-labelledby="title desc">
+<title id="title">Enterprise Defense-in-Depth Network Architecture</title>
+<desc id="desc">Illustrative blue network engineering diagram with WAN, edge router, core switch, departmental VLANs and data center.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#061323"/><stop offset=".55" stop-color="#0A2340"/><stop offset="1" stop-color="#07111F"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12385B"/><stop offset="1" stop-color="#0A1B30"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00AEEF"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#2C6A97" stroke-opacity=".17"/></pattern>
+  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="9" stdDeviation="10" flood-color="#000814" flood-opacity=".55"/></filter>
+  <style>
+    .eyebrow{font:600 15px 'Segoe UI',Arial,sans-serif;letter-spacing:3px;fill:#59C8F4}
+    .heading{font:700 43px 'Segoe UI',Arial,sans-serif;fill:#F0F8FF}
+    .sub{font:400 18px 'Segoe UI',Arial,sans-serif;fill:#A9C4DA}
+    .nodeTitle{font:700 17px 'Segoe UI',Arial,sans-serif;fill:#EAF7FF}
+    .nodeSub{font:400 12px 'Segoe UI',Arial,sans-serif;fill:#91B6D0}
+    .small{font:600 11px 'Segoe UI',Arial,sans-serif;fill:#64D4FA;letter-spacing:1.2px}
+    .link{fill:none;stroke:#159ED8;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+    .dash{stroke-dasharray:8 11;animation:flow 7s linear infinite}
+    .pulse{animation:pulse 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes flow{to{stroke-dashoffset:-76}}
+    @keyframes pulse{0%,100%{opacity:.45;transform:scale(.9)}50%{opacity:1;transform:scale(1.12)}}
+  </style>
+</defs>
+<rect width="1600" height="620" rx="28" fill="url(#bg)"/>
+<rect width="1600" height="620" rx="28" fill="url(#grid)"/>
+<g opacity=".2" fill="none" stroke="#25B9EF" stroke-width="2">
+ <path d="M0 390H145L185 350H295M1300 0V82L1360 142H1600M0 145H110L155 190H240M1250 620V565L1300 515H1600"/>
+ <circle cx="145" cy="390" r="5" fill="#25B9EF"/><circle cx="1360" cy="142" r="5" fill="#25B9EF"/><circle cx="155" cy="190" r="5" fill="#25B9EF"/>
+</g>
+<g transform="translate(76 74)">
+ <rect x="0" y="0" width="7" height="24" rx="3" fill="url(#accent)"/>
+ <text x="23" y="18" class="eyebrow">NETWORK ENGINEERING / PACKET TRACER LAB</text>
+ <text x="0" y="83" class="heading">ENTERPRISE DEFENSE-IN-DEPTH</text>
+ <text x="2" y="119" class="sub">Corporate Network Infrastructure &amp; Security Architecture</text>
+ <g transform="translate(0 150)">
+  <rect width="195" height="31" rx="15" fill="#0C3556" stroke="#168BC4"/>
+  <circle cx="17" cy="15.5" r="4" fill="#36D399" class="pulse"/>
+  <text x="31" y="20" class="small">SEGMENTED NETWORK</text>
+  <rect x="208" width="150" height="31" rx="15" fill="#0C3556" stroke="#168BC4"/>
+  <text x="226" y="20" class="small">VLAN / ACL</text>
+  <rect x="371" width="150" height="31" rx="15" fill="#0C3556" stroke="#168BC4"/>
+  <text x="389" y="20" class="small">LAYER 3 CORE</text>
+ </g>
+</g>
+<g>
+ <path d="M790 198V238" class="link dash"/>
+ <path d="M790 320V365" class="link dash"/>
+ <path d="M790 365H360V414M790 365H800V414M790 365H1240V414" class="link"/>
+ <g fill="#36D5FF" filter="url(#glow)"><circle cx="790" cy="216" r="5" class="pulse"/><circle cx="790" cy="344" r="5" class="pulse"/><circle cx="565" cy="365" r="4" class="pulse"/><circle cx="1025" cy="365" r="4" class="pulse"/></g>
+</g>
+<g transform="translate(700 140)" filter="url(#shadow)">
+ <rect width="180" height="58" rx="14" fill="url(#panel)" stroke="#1BA6E0" stroke-width="1.5"/>
+ <g transform="translate(18 13)" fill="none" stroke="#4CCBFA" stroke-width="2"><path d="M9 23c-5 0-8-3-8-7s3-7 8-7c2-5 6-7 11-5 4 1 6 5 6 9 5 0 8 2 8 6s-3 4-8 4z"/><path d="M17 7V28M9 13l8 6 8-6"/></g>
+ <text x="67" y="25" class="nodeTitle">WAN / ISP</text><text x="67" y="42" class="nodeSub">Cloud-PT simulation</text>
+</g>
+<g transform="translate(700 238)" filter="url(#shadow)">
+ <rect width="180" height="82" rx="14" fill="url(#panel)" stroke="#1BA6E0" stroke-width="1.5"/>
+ <g transform="translate(17 23)" stroke="#53D2FF" fill="none" stroke-width="2"><rect x="0" y="0" width="42" height="30" rx="5"/><path d="M7 8h6m5 0h6m5 0h6M7 16h6m5 0h6m5 0h6M10 30v5m22-5v5M7 35h28"/></g>
+ <text x="72" y="34" class="nodeTitle">EDGE ROUTER</text><text x="72" y="53" class="nodeSub">Cisco 2911</text><text x="72" y="68" class="nodeSub">WAN / Routing</text>
+</g>
+<g transform="translate(680 414)" filter="url(#shadow)">
+ <rect width="220" height="84" rx="14" fill="url(#panel)" stroke="#21C0F0" stroke-width="1.8"/>
+ <g transform="translate(18 23)" stroke="#54D8FF" fill="none" stroke-width="2"><rect x="0" y="0" width="48" height="34" rx="5"/><path d="M7 8h7m5 0h7m5 0h7M7 17h7m5 0h7m5 0h7M7 26h7m5 0h7m5 0h7"/></g>
+ <text x="82" y="32" class="nodeTitle">CORE LAYER</text><text x="82" y="51" class="nodeSub">Cisco 3560 · L3 Switching</text><text x="82" y="67" class="nodeSub">Inter-VLAN Routing</text>
+</g>
+<g transform="translate(245 414)" filter="url(#shadow)">
+ <rect width="230" height="84" rx="14" fill="url(#panel)" stroke="#167EBA"/>
+ <g transform="translate(17 24)" stroke="#55CFF9" fill="none" stroke-width="2"><rect width="42" height="31" rx="5"/><path d="M7 9h6m6 0h6m6 0h4M7 19h6m6 0h6m6 0h4M9 31v5m24-5v5"/></g>
+ <text x="72" y="31" class="nodeTitle">ACCESS LAYER</text><text x="72" y="51" class="nodeSub">Cisco 2960 switches</text><text x="72" y="67" class="nodeSub">Department access</text>
+</g>
+<g transform="translate(505 526)"><rect width="190" height="54" rx="10" fill="#0B2944" stroke="#146C9C"/><text x="14" y="21" class="small">VLAN 10 / 20 / 30</text><text x="14" y="40" class="nodeSub">IT · Finance · HR</text></g>
+<g transform="translate(720 526)"><rect width="190" height="54" rx="10" fill="#0B2944" stroke="#146C9C"/><text x="14" y="21" class="small">VLAN 60 / 70</text><text x="14" y="40" class="nodeSub">Operations</text></g>
+<g transform="translate(1125 414)" filter="url(#shadow)">
+ <rect width="230" height="84" rx="14" fill="url(#panel)" stroke="#1689BD"/>
+ <g transform="translate(17 20)" stroke="#55D7FB" fill="none" stroke-width="2"><rect x="0" y="0" width="42" height="38" rx="4"/><path d="M6 9h30M6 19h30M6 29h30"/><circle cx="34" cy="9" r="1.5" fill="#39D8A3"/><circle cx="34" cy="19" r="1.5" fill="#39D8A3"/><circle cx="34" cy="29" r="1.5" fill="#39D8A3"/></g>
+ <text x="72" y="31" class="nodeTitle">DATA CENTER</text><text x="72" y="51" class="nodeSub">VLAN 50 · 192.168.50.0/24</text><text x="72" y="67" class="nodeSub">Centralized services</text>
+</g>
+<g transform="translate(1117 526)"><rect width="246" height="54" rx="10" fill="#0B2944" stroke="#146C9C"/><text x="14" y="21" class="small">DHCP · DNS · WEB · FTP</text><text x="14" y="40" class="nodeSub">Email · Internal application</text></g>
+<g transform="translate(76 542)"><text class="small" x="0" y="0">DESIGNED FOR</text><text x="0" y="24" class="nodeSub">Segmentation · Controlled traffic · Secure management</text></g>
+<g transform="translate(1430 568)"><circle cx="0" cy="0" r="4" fill="#38D8A2"/><text x="13" y="4" class="nodeSub">Illustrative architecture</text></g>
+</svg>
