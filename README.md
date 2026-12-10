@@ -1,19 +1,27 @@
-# 🛡️ Enterprise Defense-in-Depth Network Architecture
+<!-- Visual enhancement only: original technical content preserved below. -->
 
 <p align="center">
-  <strong>Corporate Network Infrastructure & Cybersecurity</strong><br>
+  <img src="assets/banners/network-hero.svg" alt="Enterprise Defense-in-Depth — Network Engineering" width="100%">
+</p>
+
+<p align="center">
+  <strong>Corporate Network Infrastructure &amp; Cybersecurity</strong><br>
   <em>Cisco Packet Tracer · Network Security · Infrastructure Design</em>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer">
-  <img src="https://img.shields.io/badge/Focus-Network%20Security-CC0000?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Network Security">
-  <img src="https://img.shields.io/badge/Architecture-Defense--in--Depth-2F855A?style=for-the-badge" alt="Defense in Depth">
+  <img src="https://img.shields.io/badge/Platform-Cisco%20Packet%20Tracer-049FD9?style=for-the-badge&amp;logo=cisco&amp;logoColor=white" alt="Cisco Packet Tracer">
+  <img src="https://img.shields.io/badge/Focus-Network%20Security-087EBD?style=for-the-badge&amp;logo=kalilinux&amp;logoColor=white" alt="Network Security">
+  <img src="https://img.shields.io/badge/Architecture-Defense--in--Depth-123D63?style=for-the-badge" alt="Defense in Depth">
 </p>
 
 <p align="center">
   <a href="#-english">🇺🇸 English</a> &nbsp;·&nbsp;
   <a href="#-português">🇧🇷 Português</a>
+</p>
+
+<p align="center">
+  <sub>NETWORK ENGINEERING · VLAN SEGMENTATION · ROUTING &amp; SWITCHING · INFRASTRUCTURE SECURITY</sub>
 </p>
 
 ---
