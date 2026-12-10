@@ -44,8 +44,6 @@ The project explores the **Defense-in-Depth** security model through network seg
 
 ---
 
-# 🇺🇸 English
-
 <p align="center">
   <img src="assets/cyberpunk/section-network.svg" alt="Network architecture cyberpunk divider" width="100%">
 </p>
