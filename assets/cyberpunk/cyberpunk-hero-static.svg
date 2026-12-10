@@ -19,8 +19,8 @@
  .chip{font:700 15px 'Segoe UI',Arial,sans-serif;letter-spacing:1.5px;fill:#D7F7FF}
  .label{font:700 19px 'Segoe UI',Arial,sans-serif;letter-spacing:1px;fill:#F0FAFF}
  .small{font:500 14px 'Segoe UI',Arial,sans-serif;letter-spacing:1px;fill:#9DC7DE}
- .trace{fill:none;stroke:#17DFFF;stroke-width:3;stroke-linecap:round;stroke-dasharray:9 15;animation:flow 5s linear infinite}
- .led{animation:blink 1.8s ease-in-out infinite}
+ .trace{fill:none;stroke:#17DFFF;stroke-width:3;stroke-linecap:round;stroke-dasharray:9 15;}
+ .led{}
  .float{transform-box:fill-box;transform-origin:center}
  }
  50%{opacity:1}}
