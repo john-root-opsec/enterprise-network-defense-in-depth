@@ -1,7 +1,7 @@
-<!-- Visual redesign pass: presentation assets and layout only. Technical copy and data are preserved. -->
+<!-- Cyberpunk premium visual layer. Original technical paragraphs and table values retained. -->
 
 <p align="center">
-  <img src="assets/banners/network-hero-3d.svg" alt="Enterprise Defense-in-Depth — 3D network engineering banner" width="100%">
+  <img src="assets/cyberpunk/cyberpunk-hero.svg" alt="Enterprise Defense-in-Depth — Cyberpunk Network Operations" width="100%">
 </p>
 
 <p align="center">
@@ -10,31 +10,27 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Cisco%20Packet%20Tracer-049FD9?style=for-the-badge&amp;logo=cisco&amp;logoColor=white" alt="Cisco Packet Tracer">
-  <img src="https://img.shields.io/badge/Focus-Network%20Security-087EBD?style=for-the-badge&amp;logo=kalilinux&amp;logoColor=white" alt="Network Security">
-  <img src="https://img.shields.io/badge/Architecture-Defense--in--Depth-123D63?style=for-the-badge" alt="Defense in Depth">
+  <img src="https://img.shields.io/badge/PLATFORM-CISCO%20PACKET%20TRACER-00BCEB?style=for-the-badge&amp;logo=cisco&amp;logoColor=white" alt="Cisco Packet Tracer">
+  <img src="https://img.shields.io/badge/FOCUS-NETWORK%20SECURITY-8138C7?style=for-the-badge&amp;logo=kalilinux&amp;logoColor=white" alt="Network Security">
+  <img src="https://img.shields.io/badge/ARCHITECTURE-DEFENSE--IN--DEPTH-142A4C?style=for-the-badge" alt="Defense in Depth">
 </p>
 
 <p align="center">
   <a href="#-english">🇺🇸 English</a> &nbsp;·&nbsp;
-  <a href="#-português">🇧🇷 Português</a>
-</p>
-
-<p align="center">
-  <sub>NETWORK ENGINEERING&nbsp; / &nbsp;VLAN SEGMENTATION&nbsp; / &nbsp;ROUTING &amp; SWITCHING&nbsp; / &nbsp;INFRASTRUCTURE SECURITY</sub>
-</p>
-
-<p align="center">
+  <a href="#-português">🇧🇷 Português</a> &nbsp;·&nbsp;
   <a href="topology/enterprise-network-topology.png">NETWORK TOPOLOGY</a> &nbsp;·&nbsp;
   <a href="topology/enterprise-network.pkt">PACKET TRACER FILE</a> &nbsp;·&nbsp;
-  <a href="tests/README.md">TEST EVIDENCE</a> &nbsp;·&nbsp;
-  <a href="configs/README.md">CONFIGURATION INDEX</a>
+  <a href="tests/README.md">TEST EVIDENCE</a>
+</p>
+
+<p align="center">
+  <sub>CYBER OPERATIONS / NETWORK ENGINEERING / SEGMENTATION / ROUTING / SECURITY</sub>
 </p>
 
 ---
 
 <p align="center">
-  <img src="assets/diagrams/section-overview.svg" alt="Project overview technical section header" width="100%">
+  <img src="assets/cyberpunk/section-project.svg" alt="Project overview section visual" width="100%">
 </p>
 
 ## 📌 Project Overview
@@ -46,7 +42,7 @@ The project explores the **Defense-in-Depth** security model through network seg
 > **Objective:** Design a segmented corporate network with layered security controls, simulating real-world enterprise infrastructure.
 
 <p align="center">
-  <img src="assets/animations/protocol-pulse.svg" alt="Animated network data flow divider" width="100%">
+  <img src="assets/animations/protocol-pulse.svg" alt="Animated network data flow" width="100%">
 </p>
 
 ---
@@ -54,7 +50,7 @@ The project explores the **Defense-in-Depth** security model through network seg
 # 🇺🇸 English
 
 <p align="center">
-  <img src="assets/diagrams/section-overview.svg" alt="Network engineering architecture section header" width="100%">
+  <img src="assets/cyberpunk/section-network.svg" alt="Network architecture section divider" width="100%">
 </p>
 
 ## 🏗️ Network Architecture
@@ -76,13 +72,13 @@ The project explores the **Defense-in-Depth** security model through network seg
 </p>
 
 <p align="center">
-  <img src="assets/diagrams/section-security.svg" alt="Network security section header" width="100%">
+  <img src="assets/cyberpunk/section-security.svg" alt="Security implementation section divider" width="100%">
 </p>
 
 ## 🔐 Security Implementation
 
 <p align="center">
-  <img src="assets/diagrams/security-3d.svg" alt="Isometric network security controls visualization" width="100%">
+  <img src="assets/diagrams/security-3d.svg" alt="Network security controls visualization" width="100%">
 </p>
 
 ### 01 · Network Segmentation
@@ -106,17 +102,17 @@ Secure administrative access using **SSH version 2**, encrypted password configu
 Address translation on the border router to allow internal hosts to access an external network through a shared public-facing address, subject to the simulated WAN configuration.
 
 <p align="center">
-  <img src="assets/animations/protocol-pulse.svg" alt="Animated network data flow divider" width="100%">
+  <img src="assets/animations/protocol-pulse.svg" alt="Animated network data flow" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/diagrams/section-datacenter.svg" alt="Data center infrastructure section header" width="100%">
+  <img src="assets/cyberpunk/section-data.svg" alt="Data center services section divider" width="100%">
 </p>
 
 ## 🖥️ Data Center Services
 
 <p align="center">
-  <img src="assets/diagrams/data-center-3d.svg" alt="Isometric 3D data center server racks with status indicators" width="100%">
+  <img src="assets/diagrams/data-center-3d.svg" alt="3D isometric data center server racks with animated status indicators" width="100%">
 </p>
 
 | Server | Purpose |
@@ -132,7 +128,7 @@ Address translation on the border router to allow internal hosts to access an ex
 </p>
 
 <p align="center">
-  <img src="assets/diagrams/project-goals.svg" alt="Network engineering project goals visual" width="100%">
+  <img src="assets/cyberpunk/section-goals.svg" alt="Project goals section divider" width="100%">
 </p>
 
 ## 🎯 Project Goals
@@ -147,7 +143,7 @@ Address translation on the border router to allow internal hosts to access an ex
 ---
 
 <p align="center">
-  <img src="assets/diagrams/section-security.svg" alt="Implementation note section divider" width="100%">
+  <img src="assets/cyberpunk/section-security.svg" alt="Implementation note section divider" width="100%">
 </p>
 
 ## ⚠️ Implementation Note

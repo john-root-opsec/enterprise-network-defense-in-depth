@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="900" viewBox="0 0 1800 900" role="img" aria-labelledby="title desc">
+<title id="title">Enterprise Defense-in-Depth — Cybernetic Network Operations</title>
+<desc id="desc">A premium cyberpunk network operations scene: isolated title panel on the left, isometric data center racks and network hardware on the right, flowing cyan and electric-blue connections, magenta accent lighting.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050711"/><stop offset=".45" stop-color="#08152A"/><stop offset="1" stop-color="#0B0920"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0B1B33" stop-opacity=".98"/><stop offset="1" stop-color="#070E1D" stop-opacity=".98"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#247CAA"/><stop offset=".42" stop-color="#123756"/><stop offset="1" stop-color="#07101F"/></linearGradient>
+ <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#69E8FF"/><stop offset=".55" stop-color="#168DC6"/><stop offset="1" stop-color="#1748A6"/></linearGradient>
+ <linearGradient id="pink" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#F044C6"/><stop offset="1" stop-color="#642AFF"/></linearGradient>
+ <linearGradient id="beam"><stop stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#22D3EE"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#1A82B6" stroke-opacity=".16" stroke-width="1"/></pattern>
+ <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#9BEAFF" stroke-opacity=".035"/></pattern>
+ <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="shadow" x="-30%" y="-30%" width="170%" height="190%"><feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#000" flood-opacity=".7"/></filter>
+ <style>
+ .micro{font:700 16px 'Segoe UI',Arial,sans-serif;letter-spacing:4px;fill:#5CE5FF}
+ .title{font:800 72px 'Segoe UI',Arial,sans-serif;letter-spacing:-1px;fill:#F3FAFF}
+ .sub{font:400 23px 'Segoe UI',Arial,sans-serif;fill:#9AB9D3}
+ .tag{font:700 13px 'Segoe UI',Arial,sans-serif;letter-spacing:1.8px;fill:#BDEEFF}
+ .label{font:700 17px 'Segoe UI',Arial,sans-serif;fill:#EAF8FF;letter-spacing:.7px}
+ .small{font:400 13px 'Segoe UI',Arial,sans-serif;fill:#8EB4CE}
+ .line{fill:none;stroke:#27C9F4;stroke-width:3;stroke-linecap:round;stroke-dasharray:10 12;animation:flow 6s linear infinite}
+ .pulse{animation:pulse 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ .float{animation:float 5.5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ .scanline{animation:scanline 8s linear infinite}
+ @keyframes flow{to{stroke-dashoffset:-110}}
+ @keyframes pulse{0%,100%{opacity:.4;transform:scale(.85)}50%{opacity:1;transform:scale(1.25)}}
+ @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+ @keyframes scanline{from{transform:translateY(-100px)}to{transform:translateY(900px)}}
+ </style>
+</defs>
+<rect width="1800" height="900" rx="30" fill="url(#bg)"/><rect width="1800" height="900" rx="30" fill="url(#grid)"/><rect width="1800" height="900" rx="30" fill="url(#scan)"/>
+<path d="M0 170H320L365 125H690M1800 690H1545L1490 745H1240M0 760H180L220 720H360" fill="none" stroke="#1B7AA5" stroke-width="2" opacity=".45"/>
+<path d="M0 180H740M0 740H740" stroke="#16C8F1" stroke-opacity=".3" stroke-width="1"/>
+<!-- left hero panel: isolated typography, no hardware behind text -->
+<rect x="55" y="55" width="790" height="790" rx="24" fill="url(#panel)" stroke="#174A70" stroke-width="2"/>
+<rect x="55" y="55" width="790" height="790" rx="24" fill="url(#grid)" opacity=".6"/>
+<path d="M55 135H845" stroke="#1E668E" stroke-width="2"/>
+<rect x="92" y="98" width="8" height="28" rx="4" fill="#2DE2FF" filter="url(#glow)"/>
+<text x="120" y="120" class="micro">NETWORK ENGINEERING / CYBER OPERATIONS</text>
+<text x="96" y="270" class="title">ENTERPRISE</text>
+<text x="96" y="355" class="title">DEFENSE-IN-</text>
+<text x="96" y="440" class="title">DEPTH</text>
+<rect x="96" y="480" width="610" height="2" fill="url(#beam)"/>
+<text x="98" y="530" class="sub">Corporate Network Infrastructure</text>
+<text x="98" y="565" class="sub">&amp; Cybersecurity Architecture</text>
+<g transform="translate(98 630)">
+ <rect width="205" height="48" rx="8" fill="#0A2943" stroke="#1D95C6"/><circle cx="22" cy="24" r="5" fill="#40E0B0" class="pulse"/><text x="40" y="29" class="tag">VLAN SEGMENTATION</text>
+ <rect x="222" width="145" height="48" rx="8" fill="#171938" stroke="#8B47DB"/><path d="M240 18h18M240 25h18M240 32h18" stroke="#C28AFF" stroke-width="2"/><text x="267" y="29" class="tag">ACL / AAA</text>
+ <rect x="384" width="150" height="48" rx="8" fill="#0A2943" stroke="#1D95C6"/><path d="M402 17h24v14h-24z" fill="none" stroke="#55DCFF" stroke-width="2"/><text x="437" y="29" class="tag">LAYER 3 CORE</text>
+ </g>
+<text x="98" y="755" class="micro" style="font-size:12px;letter-spacing:2.5px">CISCO PACKET TRACER  ·  NETWORK SECURITY  ·  ROUTING &amp; SWITCHING</text>
+<!-- right equipment field -->
+<g transform="translate(905 65)">
+ <text x="0" y="20" class="micro">LIVE INFRASTRUCTURE MAP / VISUALIZATION</text>
+ <text x="0" y="50" class="small">SIMULATED NETWORK ENVIRONMENT</text>
+</g>
+<!-- circuitry in background -->
+<g fill="none" stroke="#1D85B5" stroke-width="2" opacity=".5">
+ <path d="M880 210H1000L1040 170H1240L1280 210H1690"/>
+ <path d="M920 800H1040L1080 760H1320L1360 800H1740"/>
+ <path d="M1700 120V220L1650 270V390"/>
+ <path d="M910 550H980L1030 500H1140"/>
+ <circle cx="1000" cy="210" r="5" fill="#22D3EE"/><circle cx="1280" cy="210" r="5" fill="#22D3EE"/><circle cx="1080" cy="760" r="5" fill="#22D3EE"/>
+</g>
+<!-- floating cloud / ISP -->
+<g class="float" transform="translate(1295 105)" filter="url(#shadow)">
+ <path d="M55 90C22 90 4 72 4 49C4 27 23 10 47 10C60 -13 88 -19 111 -7C127 1 136 15 138 31C164 25 190 41 190 65C190 82 174 90 152 90Z" fill="url(#metal)" stroke="#4FE2FF" stroke-width="3"/>
+ <path d="M72 45V76M54 57L72 76L90 57M112 45V76M94 57L112 76L130 57" stroke="#A6EEFF" stroke-width="3" fill="none"/>
+ <text x="97" y="124" class="label" text-anchor="middle">WAN / ISP</text><text x="97" y="145" class="small" text-anchor="middle">CLOUD-PT GATEWAY</text>
+</g>
+<!-- edge router -->
+<path class="line" d="M1390 260V310"/>
+<g class="float" style="animation-delay:-1.5s" transform="translate(1300 310)" filter="url(#shadow)">
+ <path d="M0 26L48 0H280L232 26Z" fill="url(#top)" stroke="#62E6FF" stroke-width="2"/>
+ <path d="M0 26H232V128H0Z" fill="url(#metal)" stroke="#27BFEF" stroke-width="2"/>
+ <path d="M232 26L280 0V102L232 128Z" fill="#071A30" stroke="#27BFEF" stroke-width="2"/>
+ <g fill="#57DFFF" filter="url(#glow)"><circle cx="28" cy="56" r="5" class="pulse"/><circle cx="49" cy="56" r="5"/><circle cx="70" cy="56" r="5"/><circle cx="91" cy="56" r="5"/></g>
+ <g stroke="#237BA9" stroke-width="3"><path d="M25 84H200M25 101H200"/></g>
+ <text x="115" y="160" class="label" text-anchor="middle">EDGE ROUTER</text><text x="115" y="181" class="small" text-anchor="middle">CISCO 2911 / WAN EDGE</text>
+</g>
+<!-- connections to core + data center -->
+<path class="line" d="M1415 505V555L1210 605M1415 505V555L1600 605"/>
+<!-- core switch -->
+<g transform="translate(1005 615)" filter="url(#shadow)">
+ <path d="M0 22L40 0H260L220 22Z" fill="url(#top)" stroke="#62E6FF" stroke-width="2"/>
+ <path d="M0 22H220V105H0Z" fill="url(#metal)" stroke="#27BFEF" stroke-width="2"/>
+ <path d="M220 22L260 0V83L220 105Z" fill="#071A30" stroke="#27BFEF" stroke-width="2"/>
+ <g fill="#50DFFF"><circle cx="23" cy="51" r="4"/><circle cx="42" cy="51" r="4"/><circle cx="61" cy="51" r="4"/><circle cx="80" cy="51" r="4"/><circle cx="99" cy="51" r="4"/><circle cx="118" cy="51" r="4"/></g>
+ <text x="110" y="137" class="label" text-anchor="middle">CORE SWITCH</text><text x="110" y="158" class="small" text-anchor="middle">CATALYST 3560 / L3</text>
+</g>
+<!-- access -->
+<g transform="translate(880 420)" filter="url(#shadow)">
+ <path d="M0 18L36 0H210L174 18Z" fill="url(#top)" stroke="#62E6FF" stroke-width="2"/>
+ <path d="M0 18H174V84H0Z" fill="url(#metal)" stroke="#27BFEF" stroke-width="2"/>
+ <path d="M174 18L210 0V66L174 84Z" fill="#071A30" stroke="#27BFEF" stroke-width="2"/>
+ <g fill="#54E5FF"><circle cx="18" cy="42" r="3.5"/><circle cx="34" cy="42" r="3.5"/><circle cx="50" cy="42" r="3.5"/><circle cx="66" cy="42" r="3.5"/><circle cx="82" cy="42" r="3.5"/></g>
+ <text x="87" y="111" class="label" text-anchor="middle">ACCESS LAYER</text><text x="87" y="130" class="small" text-anchor="middle">CATALYST 2960</text>
+</g>
+<!-- server racks -->
+<g class="float" style="animation-delay:-2.6s" transform="translate(1450 610)" filter="url(#shadow)">
+ <g><path d="M0 16L22 0H108L86 16Z" fill="#6BE7FF"/><path d="M0 16H86V185H0Z" fill="#0A233B" stroke="#33C7F2" stroke-width="2"/><path d="M86 16L108 0V169L86 185Z" fill="#07182A" stroke="#33C7F2" stroke-width="2"/>
+ <g fill="#081321" stroke="#236D91"><rect x="10" y="30" width="65" height="28" rx="3"/><rect x="10" y="67" width="65" height="28" rx="3"/><rect x="10" y="104" width="65" height="28" rx="3"/><rect x="10" y="141" width="65" height="28" rx="3"/></g><g fill="#43E5B0"><circle cx="66" cy="43" r="3" class="pulse"/><circle cx="66" cy="80" r="3" class="pulse"/><circle cx="66" cy="117" r="3" class="pulse"/><circle cx="66" cy="154" r="3" class="pulse"/></g></g>
+ <g transform="translate(125 0)"><path d="M0 16L22 0H108L86 16Z" fill="#6BE7FF"/><path d="M0 16H86V185H0Z" fill="#0A233B" stroke="#33C7F2" stroke-width="2"/><path d="M86 16L108 0V169L86 185Z" fill="#07182A" stroke="#33C7F2" stroke-width="2"/><g fill="#081321" stroke="#236D91"><rect x="10" y="30" width="65" height="28" rx="3"/><rect x="10" y="67" width="65" height="28" rx="3"/><rect x="10" y="104" width="65" height="28" rx="3"/><rect x="10" y="141" width="65" height="28" rx="3"/></g><g fill="#43E5B0"><circle cx="66" cy="43" r="3" class="pulse"/><circle cx="66" cy="80" r="3" class="pulse"/><circle cx="66" cy="117" r="3" class="pulse"/><circle cx="66" cy="154" r="3" class="pulse"/></g></g>
+ <text x="105" y="215" class="label" text-anchor="middle">DATA CENTER</text><text x="105" y="235" class="small" text-anchor="middle">VLAN 50 / SERVER FARM</text>
+</g>
+<!-- neon packets -->
+<g filter="url(#glow)"><circle cx="1415" cy="280" r="7" fill="#F14ACB" class="pulse"/><circle cx="1210" cy="605" r="6" fill="#27DDF8" class="pulse"/><circle cx="1600" cy="605" r="6" fill="#27DDF8" class="pulse"/></g>
+<g transform="translate(905 830)"><text class="micro" style="font-size:11px;letter-spacing:2px">SYSTEM VISUALIZATION / ILLUSTRATIVE NETWORK EQUIPMENT</text></g>
+</svg>
