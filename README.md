@@ -1,4 +1,4 @@
-<!-- Cyberpunk premium visual layer. Original technical paragraphs and table values retained. -->
+<!-- CYBERPUNK PREMIUM REDESIGN / Original project content retained. -->
 
 <p align="center">
   <img src="assets/cyberpunk/cyberpunk-hero.svg" alt="Enterprise Defense-in-Depth — Cyberpunk Network Operations" width="100%">
@@ -20,17 +20,14 @@
   <a href="#-português">🇧🇷 Português</a> &nbsp;·&nbsp;
   <a href="topology/enterprise-network-topology.png">NETWORK TOPOLOGY</a> &nbsp;·&nbsp;
   <a href="topology/enterprise-network.pkt">PACKET TRACER FILE</a> &nbsp;·&nbsp;
-  <a href="tests/README.md">TEST EVIDENCE</a>
-</p>
-
-<p align="center">
-  <sub>CYBER OPERATIONS / NETWORK ENGINEERING / SEGMENTATION / ROUTING / SECURITY</sub>
+  <a href="tests/README.md">TEST EVIDENCE</a> &nbsp;·&nbsp;
+  <a href="configs/README.md">CONFIGURATION INDEX</a>
 </p>
 
 ---
 
 <p align="center">
-  <img src="assets/cyberpunk/section-project.svg" alt="Project overview section visual" width="100%">
+  <img src="assets/cyberpunk/section-project.svg" alt="Project overview visual divider" width="100%">
 </p>
 
 ## 📌 Project Overview
@@ -50,7 +47,7 @@ The project explores the **Defense-in-Depth** security model through network seg
 # 🇺🇸 English
 
 <p align="center">
-  <img src="assets/cyberpunk/section-network.svg" alt="Network architecture section divider" width="100%">
+  <img src="assets/cyberpunk/section-network.svg" alt="Network architecture cyberpunk divider" width="100%">
 </p>
 
 ## 🏗️ Network Architecture
@@ -72,13 +69,13 @@ The project explores the **Defense-in-Depth** security model through network seg
 </p>
 
 <p align="center">
-  <img src="assets/cyberpunk/section-security.svg" alt="Security implementation section divider" width="100%">
+  <img src="assets/cyberpunk/section-security.svg" alt="Security implementation cyberpunk divider" width="100%">
 </p>
 
 ## 🔐 Security Implementation
 
 <p align="center">
-  <img src="assets/diagrams/security-3d.svg" alt="Network security controls visualization" width="100%">
+  <img src="assets/diagrams/security-3d.svg" alt="Isometric network security controls visualization" width="100%">
 </p>
 
 ### 01 · Network Segmentation
@@ -106,13 +103,13 @@ Address translation on the border router to allow internal hosts to access an ex
 </p>
 
 <p align="center">
-  <img src="assets/cyberpunk/section-data.svg" alt="Data center services section divider" width="100%">
+  <img src="assets/cyberpunk/section-data.svg" alt="Data center services cyberpunk divider" width="100%">
 </p>
 
 ## 🖥️ Data Center Services
 
 <p align="center">
-  <img src="assets/diagrams/data-center-3d.svg" alt="3D isometric data center server racks with animated status indicators" width="100%">
+  <img src="assets/diagrams/data-center-3d.svg" alt="Isometric 3D data center server racks with status indicators" width="100%">
 </p>
 
 | Server | Purpose |
@@ -128,7 +125,7 @@ Address translation on the border router to allow internal hosts to access an ex
 </p>
 
 <p align="center">
-  <img src="assets/cyberpunk/section-goals.svg" alt="Project goals section divider" width="100%">
+  <img src="assets/cyberpunk/section-goals.svg" alt="Project goals visual" width="100%">
 </p>
 
 ## 🎯 Project Goals
@@ -140,10 +137,53 @@ Address translation on the border router to allow internal hosts to access an ex
 - Practice ACLs, AAA/RADIUS, and NAT/PAT.
 - Validate connectivity and security policies through practical testing.
 
+<p align="center">
+  <img src="assets/cyberpunk/evidence-panel.svg" alt="Validation evidence section visual" width="100%">
+</p>
+
+## 🧪 Validation Evidence
+
+The screenshots below are original files from the repository and document practical checks performed in Cisco Packet Tracer.
+
+<details>
+<summary><strong>NET-TEST-01 — Finance to HR Connectivity</strong></summary>
+
+<p align="center"><img src="tests/screenshots/finance-to-hr.png" alt="Finance to HR connectivity test" width="95%"></p>
+
+</details>
+
+<details>
+<summary><strong>NET-TEST-02 — Operations Traffic Restriction</strong></summary>
+
+<p align="center"><img src="tests/screenshots/operations-to-sensitive-vlans-blocked.png" alt="Operations to sensitive VLANs blocked" width="95%"></p>
+
+</details>
+
+<details>
+<summary><strong>NET-TEST-03 — TI Wireless Connectivity</strong></summary>
+
+<p align="center"><img src="tests/screenshots/ti-wireless-connectivity.png" alt="TI wireless connectivity" width="95%"></p>
+
+</details>
+
+<details>
+<summary><strong>NET-TEST-04 — Internal Web Portal</strong></summary>
+
+<p align="center"><img src="tests/screenshots/internal-portal.png" alt="Internal web portal" width="95%"></p>
+
+</details>
+
+<details>
+<summary><strong>NET-TEST-05 — Secure Remote Management (SSH)</strong></summary>
+
+<p align="center"><img src="tests/screenshots/ssh-remote-management.png" alt="SSH remote management" width="95%"></p>
+
+</details>
+
 ---
 
 <p align="center">
-  <img src="assets/cyberpunk/section-security.svg" alt="Implementation note section divider" width="100%">
+  <img src="assets/cyberpunk/section-implementation.svg" alt="Implementation note divider" width="100%">
 </p>
 
 ## ⚠️ Implementation Note
