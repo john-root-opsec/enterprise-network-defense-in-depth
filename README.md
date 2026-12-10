@@ -1,7 +1,7 @@
-<!-- Visual enhancement only: original technical content preserved below. -->
+<!-- Visual presentation assets added; existing technical wording and table data preserved. -->
 
 <p align="center">
-  <img src="assets/banners/network-hero.svg" alt="Enterprise Defense-in-Depth — Network Engineering" width="100%">
+  <img src="assets/banners/network-hero-3d.svg" alt="Enterprise Defense-in-Depth — premium 3D network engineering banner" width="100%">
 </p>
 
 <p align="center">
@@ -34,11 +34,19 @@ The project explores the **Defense-in-Depth** security model through network seg
 
 > **Objective:** Design a segmented corporate network with layered security controls, simulating real-world enterprise infrastructure.
 
+<p align="center">
+  <img src="assets/animations/network-divider.svg" alt="Animated network circuit divider" width="100%">
+</p>
+
 ---
 
 # 🇺🇸 English
 
 ## 🏗️ Network Architecture
+
+<p align="center">
+  <img src="assets/diagrams/network-architecture-3d.svg" alt="Isometric enterprise network architecture visualization" width="100%">
+</p>
 
 | Component | Role |
 |---|---|
@@ -48,7 +56,15 @@ The project explores the **Defense-in-Depth** security model through network seg
 | **Cloud-PT** | Simulated ISP and external network connectivity |
 | **Data Center** | Centralized network services and application servers |
 
+<p align="center">
+  <img src="assets/animations/network-divider.svg" alt="Animated network circuit divider" width="100%">
+</p>
+
 ## 🔐 Security Implementation
+
+<p align="center">
+  <img src="assets/diagrams/security-3d.svg" alt="Isometric network security controls visualization" width="100%">
+</p>
 
 ### 01 · Network Segmentation
 Dedicated VLANs and IP subnets for IT, Finance, Human Resources, Operations, and the Data Center, reducing unnecessary communication between departments.
@@ -65,7 +81,15 @@ Secure administrative access using **SSH version 2**, encrypted password configu
 ### 05 · NAT / PAT at the Network Edge
 Address translation on the border router to allow internal hosts to access an external network through a shared public-facing address, subject to the simulated WAN configuration.
 
+<p align="center">
+  <img src="assets/animations/network-divider.svg" alt="Animated network circuit divider" width="100%">
+</p>
+
 ## 🖥️ Data Center Services
+
+<p align="center">
+  <img src="assets/diagrams/data-center-3d.svg" alt="Isometric 3D data center server racks with status indicators" width="100%">
+</p>
 
 | Server | Purpose |
 |---|---|
@@ -74,6 +98,10 @@ Address translation on the border router to allow internal hosts to access an ex
 | `SRV-WEB` | Internal web services |
 | `SRV-EMAIL` | Email services |
 | `SRV-APP` | Internal application portal |
+
+<p align="center">
+  <img src="assets/animations/network-divider.svg" alt="Animated network circuit divider" width="100%">
+</p>
 
 ## 🎯 Project Goals
 
