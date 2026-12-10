@@ -16,8 +16,6 @@
 </p>
 
 <p align="center">
-  <a href="#-english">🇺🇸 English</a> &nbsp;·&nbsp;
-  <a href="#-português">🇧🇷 Português</a> &nbsp;·&nbsp;
   <a href="topology/enterprise-network-topology.png">NETWORK TOPOLOGY</a> &nbsp;·&nbsp;
   <a href="topology/enterprise-network.pkt">PACKET TRACER FILE</a> &nbsp;·&nbsp;
   <a href="tests/README.md">TEST EVIDENCE</a> &nbsp;·&nbsp;
