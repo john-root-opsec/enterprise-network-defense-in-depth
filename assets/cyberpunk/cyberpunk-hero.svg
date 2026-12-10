@@ -15,14 +15,14 @@
  .heading{font:800 92px 'Segoe UI',Arial,sans-serif;letter-spacing:-2px;fill:#F2F8FF}
  .heading2{font:800 78px 'Segoe UI',Arial,sans-serif;letter-spacing:-1.5px;fill:#42DFFF}
  .sub{font:400 28px 'Segoe UI',Arial,sans-serif;fill:#C5D9EA}
- .chip{font:700 15px 'Segoe UI',Arial,sans-serif;letter-spacing:1.5px;fill:#D7F7FF}
+ .chip{font:700 14px 'Segoe UI',Arial,sans-serif;letter-spacing:.8px;fill:#D7F7FF}
  .label{font:700 18px 'Segoe UI',Arial,sans-serif;letter-spacing:1px;fill:#F0FAFF}
- .small{font:500 14px 'Segoe UI',Arial,sans-serif;letter-spacing:1px;fill:#9DC7DE}
+ .small{font:600 16px 'Segoe UI',Arial,sans-serif;letter-spacing:.7px;fill:#9DC7DE}
  .caption{font:700 17px 'Segoe UI',Arial,sans-serif;letter-spacing:1.1px;fill:#EAF8FF}
- .captionSub{font:500 12px 'Segoe UI',Arial,sans-serif;letter-spacing:1px;fill:#91BBD3}
- .trace{fill:none;stroke:#17DFFF;stroke-width:3;stroke-linecap:round;stroke-dasharray:8 14}
- .led{animation:pulse 1.8s ease-in-out infinite}
- @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+ .captionSub{font:600 14px 'Segoe UI',Arial,sans-serif;letter-spacing:.6px;fill:#91BBD3}
+ .trace{fill:none;stroke:#17DFFF;stroke-width:3;stroke-linecap:round;stroke-dasharray:8 14;animation:flow 4s linear infinite}
+ .led{animation:pulse 1.8s ease-in-out infinite}\n .float{animation:floatY 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}\n @keyframes flow{to{stroke-dashoffset:-88}}\n @keyframes floatY{0%,100%{translate:0 0}50%{translate:0 -7px}}
  </style>
 </defs>
 <rect width="1800" height="900" rx="30" fill="url(#bg)"/>
@@ -45,9 +45,9 @@
 </g>
 <text x="178" y="615" class="sub">Corporate Network Infrastructure</text><text x="178" y="653" class="sub">&amp; Cybersecurity Architecture</text>
 <g transform="translate(82 718)">
- <rect width="205" height="58" rx="12" fill="#09263F" stroke="#1ACFF5" stroke-width="2"/><path d="M19 29l15-12 15 12-15 12zM34 17v24" fill="none" stroke="#4CE6FF" stroke-width="2"/><text x="61" y="35" class="chip">VLAN SEGMENTATION</text>
- <rect x="222" width="170" height="58" rx="12" fill="#151A39" stroke="#8A53D6" stroke-width="2"/><path d="M244 18h16l8 10-8 12h-16l-8-12z" fill="none" stroke="#D08AFF" stroke-width="2"/><text x="279" y="35" class="chip">ACL / AAA</text>
- <rect x="407" width="210" height="58" rx="12" fill="#09263F" stroke="#1ACFF5" stroke-width="2"/><path d="M427 20h24v18h-24zM432 26h14M432 32h14" fill="none" stroke="#4CE6FF" stroke-width="2"/><text x="462" y="35" class="chip">LAYER 3 CORE</text>
+ <rect width="230" height="58" rx="12" fill="#09263F" stroke="#1ACFF5" stroke-width="2"/><path d="M19 29l15-12 15 12-15 12zM34 17v24" fill="none" stroke="#4CE6FF" stroke-width="2"/><text x="55" y="35" class="chip">VLAN SEGMENTATION</text>
+ <rect x="245" width="170" height="58" rx="12" fill="#151A39" stroke="#8A53D6" stroke-width="2"/><path d="M267 18h16l8 10-8 12h-16l-8-12z" fill="none" stroke="#D08AFF" stroke-width="2"/><text x="302" y="35" class="chip">ACL / AAA</text>
+ <rect x="430" width="210" height="58" rx="12" fill="#09263F" stroke="#1ACFF5" stroke-width="2"/><path d="M450 20h24v18h-24zM455 26h14M455 32h14" fill="none" stroke="#4CE6FF" stroke-width="2"/><text x="485" y="35" class="chip">LAYER 3 CORE</text>
 </g>
 <text x="82" y="820" class="small">SEGMENTATION  /  SECURE ACCESS  /  ROUTING &amp; SWITCHING</text>
 <!-- RIGHT: title and scene occupy a separate column -->
@@ -61,14 +61,14 @@
 <path class="trace" d="M1410 245V300H1110V340M1110 490V545H990V605M1110 545H1290V605M1460 470V545H1465V590"/>
 <g fill="#20DFFF" filter="url(#glow)"><circle cx="1410" cy="300" r="5" class="led"/><circle cx="1110" cy="545" r="5" class="led"/><circle cx="990" cy="605" r="5" class="led"/><circle cx="1290" cy="605" r="5" class="led"/></g>
 <!-- CLOUD: device isolated in its own top-right zone; caption is a separate card -->
-<g transform="translate(1310 135)" filter="url(#shadow)">
+<g class="float" transform="translate(1310 135)" filter="url(#shadow)">
  <path d="M55 95C20 95 0 75 0 51C0 26 21 8 48 8C64 -15 99 -18 122 -5C139 4 149 18 151 35C179 28 205 46 205 70C205 88 185 95 162 95Z" fill="#0B2947" stroke="#53DFFF" stroke-width="4"/>
  <path d="M103 35V76M86 52L103 35L120 52" fill="none" stroke="#A4F4FF" stroke-width="4"/>
 </g>
 <rect x="1320" y="245" width="185" height="54" rx="9" fill="#081A2D" stroke="#1A668C"/>
 <text x="1412" y="268" text-anchor="middle" class="caption">WAN / ISP</text><text x="1412" y="286" text-anchor="middle" class="captionSub">CLOUD-PT SIMULATION</text>
 <!-- ROUTER: no text placed over equipment -->
-<g transform="translate(970 345)" filter="url(#shadow)">
+<g class="float" transform="translate(970 345)" filter="url(#shadow)">
  <path d="M0 28L48 0H300L252 28Z" fill="url(#top)" stroke="#65E9FF" stroke-width="2"/>
  <path d="M0 28H252V135H0Z" fill="url(#metal)" stroke="#27CFF2" stroke-width="2"/>
  <path d="M252 28L300 0V107L252 135Z" fill="#07162A" stroke="#27CFF2" stroke-width="2"/>
@@ -78,14 +78,14 @@
 <rect x="1000" y="495" width="240" height="54" rx="9" fill="#081A2D" stroke="#1A668C"/>
 <text x="1120" y="518" text-anchor="middle" class="caption">EDGE ROUTER</text><text x="1120" y="536" text-anchor="middle" class="captionSub">CISCO 2911 / WAN ROUTING</text>
 <!-- ACCESS SWITCH -->
-<g transform="translate(850 610)" filter="url(#shadow)">
+<g class="float" transform="translate(850 610)" filter="url(#shadow)">
  <path d="M0 24L42 0H240L198 24Z" fill="url(#top)" stroke="#61E9FF" stroke-width="2"/><path d="M0 24H198V112H0Z" fill="url(#metal)" stroke="#2ACAF0" stroke-width="2"/><path d="M198 24L240 0V88L198 112Z" fill="#071629" stroke="#2ACAF0" stroke-width="2"/>
  <g fill="#51E9FF"><circle cx="24" cy="55" r="4"/><circle cx="43" cy="55" r="4"/><circle cx="62" cy="55" r="4"/><circle cx="81" cy="55" r="4"/><circle cx="100" cy="55" r="4"/><circle cx="119" cy="55" r="4"/></g>
 </g>
 <rect x="860" y="735" width="220" height="58" rx="9" fill="#081A2D" stroke="#1A668C"/>
 <text x="970" y="759" text-anchor="middle" class="caption">ACCESS SWITCH</text><text x="970" y="778" text-anchor="middle" class="captionSub">CATALYST 2960</text>
 <!-- CORE SWITCH -->
-<g transform="translate(1100 610)" filter="url(#shadow)">
+<g class="float" transform="translate(1100 610)" filter="url(#shadow)">
  <path d="M0 28L48 0H300L252 28Z" fill="url(#top)" stroke="#6DEBFF" stroke-width="2"/><path d="M0 28H252V135H0Z" fill="url(#metal)" stroke="#2ACAF0" stroke-width="2"/><path d="M252 28L300 0V107L252 135Z" fill="#071629" stroke="#2ACAF0" stroke-width="2"/>
  <g fill="#4DE4FF"><circle cx="27" cy="62" r="4"/><circle cx="48" cy="62" r="4"/><circle cx="69" cy="62" r="4"/><circle cx="90" cy="62" r="4"/><circle cx="111" cy="62" r="4"/><circle cx="132" cy="62" r="4"/><circle cx="153" cy="62" r="4"/></g>
  <g stroke="#267FA8" stroke-width="3"><path d="M22 92H225M22 112H225"/></g>
@@ -93,7 +93,7 @@
 <rect x="1120" y="755" width="240" height="58" rx="9" fill="#081A2D" stroke="#1A668C"/>
 <text x="1240" y="779" text-anchor="middle" class="caption">CORE SWITCH</text><text x="1240" y="798" text-anchor="middle" class="captionSub">CATALYST 3560 / LAYER 3</text>
 <!-- FIREWALL / SECURITY APPLIANCE -->
-<g transform="translate(1440 570)" filter="url(#glow)">
+<g class="float" transform="translate(1440 570)" filter="url(#glow)">
  <path d="M0 20L22 0H130L108 20V100L0 120Z" fill="#29113B" fill-opacity=".96" stroke="#E65BFF" stroke-width="3"/>
  <path d="M0 45H108M0 72H108M36 20V98M72 20V98" stroke="#C05BFF" stroke-width="2" opacity=".8"/>
  <path d="M27 55l18 18 39-43" fill="none" stroke="#8BF2FF" stroke-width="5"/>
@@ -101,7 +101,7 @@
 <rect x="1430" y="705" width="145" height="58" rx="9" fill="#11132B" stroke="#9B4BCB"/>
 <text x="1502" y="729" text-anchor="middle" class="caption">FIREWALL</text><text x="1502" y="748" text-anchor="middle" class="captionSub">SECURITY / ACL</text>
 <!-- SERVER RACKS: rightmost column, with dedicated caption below -->
-<g transform="translate(1560 330) scale(.82)" filter="url(#shadow)">
+<g class="float" transform="translate(1560 330) scale(.82)" filter="url(#shadow)">
  <g>
   <path d="M0 22L28 0H112L84 22Z" fill="#59DFFF" stroke="#A6F5FF"/><path d="M0 22H84V275H0Z" fill="#091B31" stroke="#2BCDF2" stroke-width="3"/><path d="M84 22L112 0V253L84 275Z" fill="#061020" stroke="#2BCDF2" stroke-width="2"/>
   <g fill="#07111F" stroke="#246D91" stroke-width="2"><rect x="10" y="38" width="64" height="43" rx="4"/><rect x="10" y="91" width="64" height="43" rx="4"/><rect x="10" y="144" width="64" height="43" rx="4"/><rect x="10" y="197" width="64" height="43" rx="4"/></g>
