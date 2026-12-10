@@ -1,7 +1,7 @@
-<!-- Visual redesign pass: presentation assets and layout only. Technical copy and data are preserved. -->
+<!-- CYBERPUNK PREMIUM REDESIGN / Original project content retained. -->
 
 <p align="center">
-  <img src="assets/banners/network-hero-3d.svg" alt="Enterprise Defense-in-Depth — 3D network engineering banner" width="100%">
+  <img src="assets/cyberpunk/cyberpunk-hero.svg" alt="Enterprise Defense-in-Depth — Cyberpunk Network Operations" width="100%">
 </p>
 
 <p align="center">
@@ -10,21 +10,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Cisco%20Packet%20Tracer-049FD9?style=for-the-badge&amp;logo=cisco&amp;logoColor=white" alt="Cisco Packet Tracer">
-  <img src="https://img.shields.io/badge/Focus-Network%20Security-087EBD?style=for-the-badge&amp;logo=kalilinux&amp;logoColor=white" alt="Network Security">
-  <img src="https://img.shields.io/badge/Architecture-Defense--in--Depth-123D63?style=for-the-badge" alt="Defense in Depth">
+  <img src="https://img.shields.io/badge/PLATFORM-CISCO%20PACKET%20TRACER-00BCEB?style=for-the-badge&amp;logo=cisco&amp;logoColor=white" alt="Cisco Packet Tracer">
+  <img src="https://img.shields.io/badge/FOCUS-NETWORK%20SECURITY-8138C7?style=for-the-badge&amp;logo=kalilinux&amp;logoColor=white" alt="Network Security">
+  <img src="https://img.shields.io/badge/ARCHITECTURE-DEFENSE--IN--DEPTH-142A4C?style=for-the-badge" alt="Defense in Depth">
 </p>
 
 <p align="center">
   <a href="#-english">🇺🇸 English</a> &nbsp;·&nbsp;
-  <a href="#-português">🇧🇷 Português</a>
-</p>
-
-<p align="center">
-  <sub>NETWORK ENGINEERING&nbsp; / &nbsp;VLAN SEGMENTATION&nbsp; / &nbsp;ROUTING &amp; SWITCHING&nbsp; / &nbsp;INFRASTRUCTURE SECURITY</sub>
-</p>
-
-<p align="center">
+  <a href="#-português">🇧🇷 Português</a> &nbsp;·&nbsp;
   <a href="topology/enterprise-network-topology.png">NETWORK TOPOLOGY</a> &nbsp;·&nbsp;
   <a href="topology/enterprise-network.pkt">PACKET TRACER FILE</a> &nbsp;·&nbsp;
   <a href="tests/README.md">TEST EVIDENCE</a> &nbsp;·&nbsp;
@@ -34,7 +27,7 @@
 ---
 
 <p align="center">
-  <img src="assets/diagrams/section-overview.svg" alt="Project overview technical section header" width="100%">
+  <img src="assets/cyberpunk/section-project.svg" alt="Project overview visual divider" width="100%">
 </p>
 
 ## 📌 Project Overview
@@ -46,7 +39,7 @@ The project explores the **Defense-in-Depth** security model through network seg
 > **Objective:** Design a segmented corporate network with layered security controls, simulating real-world enterprise infrastructure.
 
 <p align="center">
-  <img src="assets/animations/protocol-pulse.svg" alt="Animated network data flow divider" width="100%">
+  <img src="assets/animations/protocol-pulse.svg" alt="Animated network data flow" width="100%">
 </p>
 
 ---
@@ -54,7 +47,7 @@ The project explores the **Defense-in-Depth** security model through network seg
 # 🇺🇸 English
 
 <p align="center">
-  <img src="assets/diagrams/section-overview.svg" alt="Network engineering architecture section header" width="100%">
+  <img src="assets/cyberpunk/section-network.svg" alt="Network architecture cyberpunk divider" width="100%">
 </p>
 
 ## 🏗️ Network Architecture
@@ -76,7 +69,7 @@ The project explores the **Defense-in-Depth** security model through network seg
 </p>
 
 <p align="center">
-  <img src="assets/diagrams/section-security.svg" alt="Network security section header" width="100%">
+  <img src="assets/cyberpunk/section-security.svg" alt="Security implementation cyberpunk divider" width="100%">
 </p>
 
 ## 🔐 Security Implementation
@@ -106,11 +99,11 @@ Secure administrative access using **SSH version 2**, encrypted password configu
 Address translation on the border router to allow internal hosts to access an external network through a shared public-facing address, subject to the simulated WAN configuration.
 
 <p align="center">
-  <img src="assets/animations/protocol-pulse.svg" alt="Animated network data flow divider" width="100%">
+  <img src="assets/animations/protocol-pulse.svg" alt="Animated network data flow" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/diagrams/section-datacenter.svg" alt="Data center infrastructure section header" width="100%">
+  <img src="assets/cyberpunk/section-data.svg" alt="Data center services cyberpunk divider" width="100%">
 </p>
 
 ## 🖥️ Data Center Services
@@ -132,7 +125,7 @@ Address translation on the border router to allow internal hosts to access an ex
 </p>
 
 <p align="center">
-  <img src="assets/diagrams/project-goals.svg" alt="Network engineering project goals visual" width="100%">
+  <img src="assets/cyberpunk/section-goals.svg" alt="Project goals visual" width="100%">
 </p>
 
 ## 🎯 Project Goals
@@ -144,10 +137,53 @@ Address translation on the border router to allow internal hosts to access an ex
 - Practice ACLs, AAA/RADIUS, and NAT/PAT.
 - Validate connectivity and security policies through practical testing.
 
+<p align="center">
+  <img src="assets/cyberpunk/evidence-panel.svg" alt="Validation evidence section visual" width="100%">
+</p>
+
+## 🧪 Validation Evidence
+
+The screenshots below are original files from the repository and document practical checks performed in Cisco Packet Tracer.
+
+<details>
+<summary><strong>NET-TEST-01 — Finance to HR Connectivity</strong></summary>
+
+<p align="center"><img src="tests/screenshots/finance-to-hr.png" alt="Finance to HR connectivity test" width="95%"></p>
+
+</details>
+
+<details>
+<summary><strong>NET-TEST-02 — Operations Traffic Restriction</strong></summary>
+
+<p align="center"><img src="tests/screenshots/operations-to-sensitive-vlans-blocked.png" alt="Operations to sensitive VLANs blocked" width="95%"></p>
+
+</details>
+
+<details>
+<summary><strong>NET-TEST-03 — TI Wireless Connectivity</strong></summary>
+
+<p align="center"><img src="tests/screenshots/ti-wireless-connectivity.png" alt="TI wireless connectivity" width="95%"></p>
+
+</details>
+
+<details>
+<summary><strong>NET-TEST-04 — Internal Web Portal</strong></summary>
+
+<p align="center"><img src="tests/screenshots/internal-portal.png" alt="Internal web portal" width="95%"></p>
+
+</details>
+
+<details>
+<summary><strong>NET-TEST-05 — Secure Remote Management (SSH)</strong></summary>
+
+<p align="center"><img src="tests/screenshots/ssh-remote-management.png" alt="SSH remote management" width="95%"></p>
+
+</details>
+
 ---
 
 <p align="center">
-  <img src="assets/diagrams/section-security.svg" alt="Implementation note section divider" width="100%">
+  <img src="assets/cyberpunk/section-implementation.svg" alt="Implementation note divider" width="100%">
 </p>
 
 ## ⚠️ Implementation Note
