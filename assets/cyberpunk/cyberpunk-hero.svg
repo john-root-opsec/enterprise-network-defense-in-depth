@@ -15,14 +15,17 @@
  .heading{font:800 92px 'Segoe UI',Arial,sans-serif;letter-spacing:-2px;fill:#F2F8FF}
  .heading2{font:800 78px 'Segoe UI',Arial,sans-serif;letter-spacing:-1.5px;fill:#42DFFF}
  .sub{font:400 28px 'Segoe UI',Arial,sans-serif;fill:#C5D9EA}
- .chip{font:700 14px 'Segoe UI',Arial,sans-serif;letter-spacing:.8px;fill:#D7F7FF}
+ .chip{font:700 16px 'Segoe UI',Arial,sans-serif;letter-spacing:.45px;fill:#D7F7FF}
  .label{font:700 18px 'Segoe UI',Arial,sans-serif;letter-spacing:1px;fill:#F0FAFF}
  .small{font:600 16px 'Segoe UI',Arial,sans-serif;letter-spacing:.7px;fill:#9DC7DE}
  .caption{font:700 17px 'Segoe UI',Arial,sans-serif;letter-spacing:1.1px;fill:#EAF8FF}
- .captionSub{font:600 14px 'Segoe UI',Arial,sans-serif;letter-spacing:.6px;fill:#91BBD3}
- .trace{fill:none;stroke:#17DFFF;stroke-width:3;stroke-linecap:round;stroke-dasharray:8 14;animation:flow 4s linear infinite}
- .led{animation:pulse 1.8s ease-in-out infinite}\n .float{animation:floatY 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
- @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}\n @keyframes flow{to{stroke-dashoffset:-88}}\n @keyframes floatY{0%,100%{translate:0 0}50%{translate:0 -7px}}
+ .captionSub{font:600 16px 'Segoe UI',Arial,sans-serif;letter-spacing:.45px;fill:#91BBD3}
+ .trace{fill:none;stroke:#17DFFF;stroke-width:3;stroke-linecap:round;stroke-dasharray:8 14;animation:flow 2.8s linear infinite}
+ .led{animation:pulse 1.35s ease-in-out infinite}
+ .float{animation:floatY 4.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+ @keyframes flow{to{stroke-dashoffset:-88}}
+ @keyframes floatY{0%,100%{translate:0 0}50%{translate:0 -10px}}
  </style>
 </defs>
 <rect width="1800" height="900" rx="30" fill="url(#bg)"/>
@@ -45,9 +48,9 @@
 </g>
 <text x="178" y="615" class="sub">Corporate Network Infrastructure</text><text x="178" y="653" class="sub">&amp; Cybersecurity Architecture</text>
 <g transform="translate(82 718)">
- <rect width="230" height="58" rx="12" fill="#09263F" stroke="#1ACFF5" stroke-width="2"/><path d="M19 29l15-12 15 12-15 12zM34 17v24" fill="none" stroke="#4CE6FF" stroke-width="2"/><text x="55" y="35" class="chip">VLAN SEGMENTATION</text>
- <rect x="245" width="170" height="58" rx="12" fill="#151A39" stroke="#8A53D6" stroke-width="2"/><path d="M267 18h16l8 10-8 12h-16l-8-12z" fill="none" stroke="#D08AFF" stroke-width="2"/><text x="302" y="35" class="chip">ACL / AAA</text>
- <rect x="430" width="210" height="58" rx="12" fill="#09263F" stroke="#1ACFF5" stroke-width="2"/><path d="M450 20h24v18h-24zM455 26h14M455 32h14" fill="none" stroke="#4CE6FF" stroke-width="2"/><text x="485" y="35" class="chip">LAYER 3 CORE</text>
+ <rect width="260" height="58" rx="12" fill="#09263F" stroke="#1ACFF5" stroke-width="2"/><path d="M19 29l15-12 15 12-15 12zM34 17v24" fill="none" stroke="#4CE6FF" stroke-width="2"/><text x="55" y="35" class="chip">VLAN SEGMENTATION</text>
+ <rect x="275" width="170" height="58" rx="12" fill="#151A39" stroke="#8A53D6" stroke-width="2"/><path d="M297 18h16l8 10-8 12h-16l-8-12z" fill="none" stroke="#D08AFF" stroke-width="2"/><text x="332" y="35" class="chip">ACL / AAA</text>
+ <rect x="460" width="210" height="58" rx="12" fill="#09263F" stroke="#1ACFF5" stroke-width="2"/><path d="M480 20h24v18h-24zM485 26h14M485 32h14" fill="none" stroke="#4CE6FF" stroke-width="2"/><text x="515" y="35" class="chip">LAYER 3 CORE</text>
 </g>
 <text x="82" y="820" class="small">SEGMENTATION  /  SECURE ACCESS  /  ROUTING &amp; SWITCHING</text>
 <!-- RIGHT: title and scene occupy a separate column -->
