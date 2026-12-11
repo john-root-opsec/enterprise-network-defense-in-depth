@@ -37,8 +37,6 @@ The project explores the **Defense-in-Depth** security model through network seg
 > **Objective:** Design a segmented corporate network with layered security controls, simulating real-world enterprise infrastructure.
 
 <p align="center">
-  <img src="assets/animations/protocol-pulse.svg" alt="Animated network data flow" width="100%">
-</p>
 
 ---
 
@@ -46,11 +44,9 @@ The project explores the **Defense-in-Depth** security model through network seg
   <img src="assets/cyberpunk/section-network.svg" alt="Network architecture cyberpunk divider" width="100%">
 </p>
 
-## 🏗️ Network Architecture
+## 🏗️ Network Infrastructure Components
 
-<p align="center">
-  <img src="assets/diagrams/network-architecture-3d.svg" alt="Isometric enterprise network architecture visualization" width="100%">
-</p>
+Core, access, WAN edge and centralized services — roles and responsibilities.
 
 | Component | Role |
 |:--|:--|
@@ -61,18 +57,14 @@ The project explores the **Defense-in-Depth** security model through network seg
 | **Data Center** | Centralized network services and application servers |
 
 <p align="center">
-  <img src="assets/animations/network-divider.svg" alt="Animated network circuit divider" width="100%">
-</p>
+
+----
 
 <p align="center">
   <img src="assets/cyberpunk/section-security.svg" alt="Security implementation cyberpunk divider" width="100%">
 </p>
 
 ## 🔐 Security Implementation
-
-<p align="center">
-  <img src="assets/diagrams/security-3d.svg" alt="Isometric network security controls visualization" width="100%">
-</p>
 
 ### 01 · Network Segmentation
 
@@ -94,19 +86,13 @@ Secure administrative access using **SSH version 2**, encrypted password configu
 
 Address translation on the border router to allow internal hosts to access an external network through a shared public-facing address, subject to the simulated WAN configuration.
 
-<p align="center">
-  <img src="assets/animations/protocol-pulse.svg" alt="Animated network data flow" width="100%">
-</p>
+----
 
 <p align="center">
   <img src="assets/cyberpunk/section-data.svg" alt="Data center services cyberpunk divider" width="100%">
 </p>
 
 ## 🖥️ Data Center Services
-
-<p align="center">
-  <img src="assets/diagrams/data-center-3d.svg" alt="Isometric 3D data center server racks with status indicators" width="100%">
-</p>
 
 | Server | Purpose |
 |:--|:--|
@@ -116,9 +102,7 @@ Address translation on the border router to allow internal hosts to access an ex
 | `SRV-EMAIL` | Email services |
 | `SRV-APP` | Internal application portal |
 
-<p align="center">
-  <img src="assets/animations/network-divider.svg" alt="Animated network circuit divider" width="100%">
-</p>
+----
 
 <p align="center">
   <img src="assets/cyberpunk/section-goals.svg" alt="Project goals visual" width="100%">
@@ -132,6 +116,8 @@ Address translation on the border router to allow internal hosts to access an ex
 - Strengthen administrative access security.
 - Practice ACLs, AAA/RADIUS, and NAT/PAT.
 - Validate connectivity and security policies through practical testing.
+
+----
 
 <p align="center">
   <img src="assets/cyberpunk/evidence-panel.svg" alt="Validation evidence section visual" width="100%">
